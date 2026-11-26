@@ -1,0 +1,6 @@
+{
+  "name": "PulseField EOD Triage",
+  "description": "Deterministic EOD field call approval triage console for pharma RSMs, BEs, and Corporate Admin.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
